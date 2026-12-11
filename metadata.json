@@ -1,0 +1,6 @@
+{
+  "name": "PixelPress",
+  "description": "Static and dynamic image resizing, pixel scaling, format conversion, and file-size optimization studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
